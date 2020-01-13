@@ -2,15 +2,23 @@
 
 以下文档仅适用于Master分支代码。
 
-- [echarts支持]()
-- [数学公式、yuml流程图支持]()
-- [构建Towxml]()
+- [3.0 构建Towxml](https://github.com/sbfkcel/towxml/wiki/3.0-%E6%9E%84%E5%BB%BATowxml)
+- [3.0 Echarts支持](https://github.com/sbfkcel/towxml/wiki/3.0-Echarts%E6%94%AF%E6%8C%81)
+- [3.0 数字公式&yuml流程图支持](https://github.com/sbfkcel/towxml/wiki/3.0-%E6%95%B0%E5%AD%97%E5%85%AC%E5%BC%8F&yuml%E6%B5%81%E7%A8%8B%E5%9B%BE%E6%94%AF%E6%8C%81)
 
 
 ## Towxml2.0文档
 
 以下文档仅适用于2.0分支代码。
 
-- [让DEMO项目跑起来](https://github.com/sbfkcel/towxml/wiki/%E8%AE%A9DEMO%E9%A1%B9%E7%9B%AE%E8%B7%91%E8%B5%B7%E6%9D%A5)
-- [哪些文件可删除？](https://github.com/sbfkcel/towxml/wiki/%E5%93%AA%E4%BA%9B%E6%96%87%E4%BB%B6%E5%8F%AF%E5%88%A0%E9%99%A4%EF%BC%9F)
+- [2.0 让DEMO项目跑起来](https://github.com/sbfkcel/towxml/wiki/2.0-%E8%AE%A9DEMO%E9%A1%B9%E7%9B%AE%E8%B7%91%E8%B5%B7%E6%9D%A5)
+- [2.0 哪些文件可删除？](https://github.com/sbfkcel/towxml/wiki/2.0-%E5%93%AA%E4%BA%9B%E6%96%87%E4%BB%B6%E5%8F%AF%E5%88%A0%E9%99%A4%EF%BC%9F)
+
+## 官方QQ群
+
 - [**官方交流群：182874473（点击加入）**](https://jq.qq.com/?_wv=1027&k=54KTcZi)
+
+## 打赏
+
+如果你用着觉得不错，可以『打赏』支持一下。
+
