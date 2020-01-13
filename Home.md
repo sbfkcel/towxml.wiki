@@ -22,5 +22,5 @@
 
 如果你用着觉得不错，可以『打赏』支持我哟（有你的支持，相信开源会更好）。
 
-![支持开源，微信打赏。](https://www.vvadd.com/wxml_demo/qrcode.png)
+![支持开源，微信打赏。](https://www.vvadd.com/wxml_demo/qrcode.png?v=1)
 
