@@ -14,13 +14,13 @@
 - [2.0 让DEMO项目跑起来](https://github.com/sbfkcel/towxml/wiki/2.0-%E8%AE%A9DEMO%E9%A1%B9%E7%9B%AE%E8%B7%91%E8%B5%B7%E6%9D%A5)
 - [2.0 哪些文件可删除？](https://github.com/sbfkcel/towxml/wiki/2.0-%E5%93%AA%E4%BA%9B%E6%96%87%E4%BB%B6%E5%8F%AF%E5%88%A0%E9%99%A4%EF%BC%9F)
 
-## 官方QQ群
-
-- [**官方交流群：182874473（点击加入）**](https://jq.qq.com/?_wv=1027&k=54KTcZi)
-
 ## 打赏
 
 如果你用着觉得不错，可以『打赏』支持我哟（有你的支持，相信开源会更好）。
 
 ![支持开源，微信打赏。](https://www.vvadd.com/wxml_demo/qrcode.png?v=1)
+
+## 官方QQ群
+
+- [**官方交流群：182874473（点击加入）**](https://jq.qq.com/?_wv=1027&k=54KTcZi)
 
