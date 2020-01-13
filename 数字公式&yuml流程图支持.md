@@ -22,7 +22,25 @@ Towxml3.0完整地支持`Latex`及`yUML`所有功能。
 
 ## 如何插入Latex公式
 
+使用 `$` 符号起始&结尾，插入行间公式。如：
+```
+$x = {-b \pm \sqrt{b^2-4ac} \over 2a}.$
+```
+
+使用 `$$`符号起始&结尾，插入块级公式。如：
+```
+$$
+       \frac{1}{(\sqrt{\phi \sqrt{5}}-\phi) e^{\frac25 \pi}} =
+         1+\frac{e^{-2\pi}} {1+\frac{e^{-4\pi}} {1+\frac{e^{-6\pi}}
+          {1+\frac{e^{-8\pi}} {1+\ldots} } } }
+$$
+```
+
+> [93分钟学会Latex](http://www.mohu.org/info/lshort-cn.pdf)
+
 ## 如何插入yUML流程图
+
+
 
 
 
