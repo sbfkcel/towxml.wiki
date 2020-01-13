@@ -34,11 +34,24 @@ $$
 $$
 ```
 
-> [93分钟学会Latex](http://www.mohu.org/info/lshort-cn.pdf)
-
-## 如何插入yUML流程图
+> 关于更多资料[93分钟学会Latex](http://www.mohu.org/info/lshort-cn.pdf)
 
 
+## 如何插入yuml流程图
+
+考虑到渲染性能，流程图采用yuml规范。相关资料：[Create UML](https://yuml.me/diagram/scruffy/class/draw)
+
+```
+```yuml
+// {type:activity}
+// {generate:true}
+
+(start)-><a>[kettle empty]->(Fill Kettle)->|b|
+<a>[kettle full]->|b|->(Boil Kettle)->|c|
+|b|->(Add Tea Bag)->(Add Milk)->|c|->(Pour Water)
+(Pour Water)->(end)
+```                                                                                                               .
+```
 
 
 
