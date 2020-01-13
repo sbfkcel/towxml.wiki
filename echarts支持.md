@@ -1,5 +1,3 @@
-# echarts图表支持
-
 `Towxml3.0+`开始提供eacharts图表支持
 
 ## 如何支持更多图表类型？
