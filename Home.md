@@ -1,6 +1,6 @@
 ## Towxml3.0文档（beta）
 
-以下文档仅适用于Next分支代码。
+以下文档仅适用于Master分支代码。
 
 - [3.0 构建Towxml](https://github.com/sbfkcel/towxml/wiki/3.0-%E6%9E%84%E5%BB%BATowxml)
 - [3.0 让Demo跑起来](https://github.com/sbfkcel/towxml/wiki/3.0-%E8%AE%A9Demo%E8%B7%91%E8%B5%B7%E6%9D%A5)
@@ -11,7 +11,7 @@
 
 ## Towxml2.0文档
 
-以下文档仅适用于Master分支代码。
+以下文档仅适用于2.x分支代码。
 
 - [2.0 让Demo跑起来](https://github.com/sbfkcel/towxml/wiki/2.0-%E8%AE%A9Demo%E8%B7%91%E8%B5%B7%E6%9D%A5)
 - [2.0 哪些文件可删除？](https://github.com/sbfkcel/towxml/wiki/2.0-%E5%93%AA%E4%BA%9B%E6%96%87%E4%BB%B6%E5%8F%AF%E5%88%A0%E9%99%A4%EF%BC%9F)
