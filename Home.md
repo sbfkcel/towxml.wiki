@@ -20,7 +20,10 @@
 
 如果用着不错，可以『打赏』支持。因为有你，开源更美好。
 
-![支持开源，微信打赏。](https://www.vvadd.com/wxml_demo/qrcode.png?v=1)
+|微信打赏|支付宝打赏|
+|:---:|:---:|
+|![支持开源，微信打赏。](https://www.vvadd.com/wxml_demo/qrcode_wechat.png?v=1)|![支持开源，微信打赏。](https://www.vvadd.com/wxml_demo/qrcode_alipay.png?v=1)|
+
 
 ## 官方QQ群
 
