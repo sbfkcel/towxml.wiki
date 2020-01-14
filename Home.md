@@ -13,7 +13,7 @@
 
 以下文档仅适用于Master分支代码。
 
-- [2.0 让Demo跑起来](https://github.com/sbfkcel/towxml/wiki/2.0-%E8%AE%A9DEMO%E9%A1%B9%E7%9B%AE%E8%B7%91%E8%B5%B7%E6%9D%A5)
+- [2.0 让Demo跑起来](https://github.com/sbfkcel/towxml/wiki/2.0-%E8%AE%A9Demo%E8%B7%91%E8%B5%B7%E6%9D%A5)
 - [2.0 哪些文件可删除？](https://github.com/sbfkcel/towxml/wiki/2.0-%E5%93%AA%E4%BA%9B%E6%96%87%E4%BB%B6%E5%8F%AF%E5%88%A0%E9%99%A4%EF%BC%9F)
 
 ## 打赏
