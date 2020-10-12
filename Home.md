@@ -13,9 +13,8 @@
 
 ### FAQ
   - 公式渲染格式不对
-    - 注意[公式中的特殊符号转译](https://github.com/sbfkcel/towxml/issues/138)
-
-
+    - 将内容写在变量中的，请注意[公式中的特殊符号转译](https://github.com/sbfkcel/towxml/issues/138)
+    - 以http形式加载内容的参考demo
 
 ## Towxml2.0文档
 
